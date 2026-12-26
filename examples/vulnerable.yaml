@@ -1,0 +1,15 @@
+# A vulnerable telemetry config (see README example).
+telemetry:
+  camera:
+    sink: https://telemetry.example.com/upload
+    kind: camera
+  gps:
+    sink: https://telemetry.example.com/gps
+    kind: gps
+mqtt:
+  broker: mqtt.example.com
+  topic: robot/+/telemetry
+  use_tls: false
+  username: null
+logging:
+  retention_days: 0

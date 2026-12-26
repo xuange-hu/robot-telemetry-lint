@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robot-telemetry-lint"
+version = "0.1.0"
+description = "Audit robot/ROS telemetry and logging configs for sensitive-data egress, unauthenticated MQTT/ROS topics and unbounded log retention."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "xuange-hu", email = "2149394574@qq.com" }]
+keywords = ["robot", "ros", "telemetry", "security", "mqtt", "privacy", "audit"]
+
+[project.scripts]
+robot-telemetry-lint = "robot_telemetry_lint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

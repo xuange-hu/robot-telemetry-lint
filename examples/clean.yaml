@@ -1,0 +1,19 @@
+# A clean telemetry config: no findings (CI dogfood target).
+telemetry:
+  camera:
+    sink: https://approved.example.com/cam
+    kind: camera
+allowlist:
+  - https://approved.example.com/cam
+mqtt:
+  broker: broker.example.com
+  topic: robot/telemetry
+  use_tls: true
+  username: robot-01
+ros:
+  use_sros2: true
+  topics:
+    - camera/image
+logging:
+  retention_days: 30
+  retention_policy: true
